@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "aaac85c2328d9b0e3844",
+  "position": {
+    "x": 1673.4189852426339,
+    "y": 65.8664299234493,
+    "z": 5000,
+    "height": 224.35752692674919,
+    "width": 246.99911221293488,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "superstore_cleaned"
+                    }
+                  },
+                  "Property": "Total Profit Margin KPI"
+                }
+              },
+              "queryRef": "superstore_cleaned.Total Profit Margin KPI",
+              "nativeQueryRef": "Total Profit Margin KPI"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Profit Margin'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "feb4a8b1f62e9eed8219",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "superstore_cleaned"
+              }
+            },
+            "Property": "Total Profit Margin KPI"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

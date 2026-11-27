@@ -1,0 +1,110 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "ab9720ef80f85628d490",
+  "position": {
+    "x": 1673.4189852426339,
+    "y": 695.71416606643322,
+    "z": 5001,
+    "height": 335.50712742256991,
+    "width": 246.99911221293488,
+    "tabOrder": 5001
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "superstore_cleaned"
+                    }
+                  },
+                  "Property": "Total Orders Count"
+                }
+              },
+              "queryRef": "superstore_cleaned.Total Orders Count",
+              "nativeQueryRef": "Total Orders Count"
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "superstore_cleaned"
+                    }
+                  },
+                  "Property": "Order ID"
+                }
+              },
+              "queryRef": "superstore_cleaned.Order ID",
+              "nativeQueryRef": "Order ID"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Total Orders'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "0221f768f0f8ac50e1d3",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "superstore_cleaned"
+              }
+            },
+            "Property": "Order ID"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "304378cfa855a613a512",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "superstore_cleaned"
+              }
+            },
+            "Property": "Total Orders Count"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

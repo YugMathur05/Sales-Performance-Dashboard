@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Sales_Performance_Dashboard.pbix"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a6cec0a7-40f4-4dd2-b572-a67d1eda1b42"
+  }
+}

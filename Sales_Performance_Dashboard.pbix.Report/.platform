@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Sales_Performance_Dashboard.pbix"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "74652009-b97e-4640-9f7a-e1a9e04afc30"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "6f28dddd49a7a574fec9",
+  "position": {
+    "x": 1010.6380341379253,
+    "y": 49.399822442586981,
+    "z": 5002,
+    "height": 244.9407862778271,
+    "width": 302.57391246084524,
+    "tabOrder": 5002
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "superstore_cleaned"
+                    }
+                  },
+                  "Property": "Total Orders Count"
+                }
+              },
+              "queryRef": "superstore_cleaned.Total Orders Count",
+              "nativeQueryRef": "Total Orders Count"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Total Orders'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "8b0fc39bf41076f24559",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "superstore_cleaned"
+              }
+            },
+            "Property": "Total Orders Count"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+relationship a10de8cb-9e10-4db0-9cb3-214dbf34c6a2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: superstore_cleaned.'Order Date'
+	toColumn: LocalDateTable_872d4967-6f42-490a-97b5-8ca85bbcd5a7.Date
+
+relationship f3084a59-8252-4087-a4c1-7fe529f43348
+	joinOnDateBehavior: datePartOnly
+	fromColumn: superstore_cleaned.Month
+	toColumn: LocalDateTable_f25c5804-4628-40a6-9f55-011fc3cce0f2.Date
+
