@@ -56,3 +56,16 @@ Sales-Performance-Dashboard/
 ## Project Status
 The data cleaning, SQL analysis, dashboard visuals, and project documentation have been prepared. Further enhancements may include additional analysis and a normalized star-schema model.
 
+## Dashboard Preview
+
+### Dashboard Overview
+![Dashboard Overview](docs/screenshots/dashboard-overview.png)
+
+### Monthly Sales Trend
+![Monthly Sales Trend](docs/screenshots/monthly-sales-trend.png)
+
+### Regional Sales Analysis
+![Regional Sales Analysis](docs/screenshots/regional-sales-analysis.png)
+
+### Top 10 Products
+![Top 10 Products](docs/screenshots/top-10-products.png)
